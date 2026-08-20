@@ -16,11 +16,6 @@ export const siteConfig: SiteConfig = {
   language: "ar",
   direction: "rtl",
 
-  branding: {
-    logo: "/images/hero/logodiamond.png",
-    logoAlt: "شعار طيبة 109",
-  },
-
   colors: {
     navy: "#071A2B",
     deepNavy: "#04111D",
@@ -37,9 +32,9 @@ export const siteConfig: SiteConfig = {
 
   // Not provided yet — intentionally left empty rather than invented.
   contact: {
-    whatsapp: "",
-    phone: "",
-  },
+  whatsapp: "966533086068",
+  phone: "966533086068",
+},
 
   location: {
     googleMapsUrl:

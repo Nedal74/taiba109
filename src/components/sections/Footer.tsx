@@ -18,9 +18,7 @@ export function Footer() {
   const whatsappUrl = `https://wa.me/${phoneNumber}`;
   const emailUrl = `mailto:${email}`;
 
-  const mapsUrl =
-    siteConfig.googleMapsUrl || "#";
-
+  const mapsUrl = siteConfig.location.googleMapsUrl || "#";
   return (
     <footer
       dir="rtl"
